@@ -177,6 +177,7 @@ fn select(
 /// Read the markup the visitor typed, run the query, and answer what the
 /// engine found — the rows, the count, what the parser repaired, and the
 /// document as HTML writes it back.
+#export_name("probe")
 pub fn probe(markup : String, engine : String, query : String) -> String {
   let document = @html.loads(markup)
   let answer = answer_json(
@@ -193,6 +194,7 @@ pub fn probe(markup : String, engine : String, query : String) -> String {
 ///|
 /// The same query, then `set_text` on every node it answered, then the
 /// document written back: the whole claim of the library in one call.
+#export_name("rewrite")
 pub fn rewrite(
   markup : String,
   engine : String,
@@ -212,6 +214,7 @@ pub fn rewrite(
 
 ///|
 /// The document alone: what the tolerance reader made of the markup.
+#export_name("read")
 pub fn read(markup : String) -> String {
   let document = @html.loads(markup)
   let answer : Json = {

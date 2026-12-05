@@ -9,5 +9,7 @@ import {
 }
 
 options(
-  link: { "js": { "exports": [ "probe", "rewrite", "read" ], "format": "esm" } },
+  link: { "js": { "format": "esm" } },
 )
+
+pkgtype(kind: "foreign_library")
