@@ -302,7 +302,7 @@ TEMPLATE = """<!DOCTYPE html>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="22" height="22" style="vertical-align:-4px;margin-right:8px"><span class="lt">&lt;</span><b>moonxml</b><span class="gt">/&gt;</span></a>
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="22" height="22" style="flex:none"><span class="lt">&lt;</span><b>moonxml</b><span class="gt">/&gt;</span></a>
     <nav class="top-nav">
       <a href="start.html">Start</a>
       <a href="selectors.html">Selectors</a>
