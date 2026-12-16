@@ -331,6 +331,10 @@ as it is; spacing is the caller's to choose. The same goes for htmx's `ws:` and 
 extensions, `hx-on` handlers and history cache: they need an event loop and a
 connection, so `moonxml/htmx` stops at the request and the swap.
 
+## Conformance
+
+Serialized XML and HTML outputs are checked round-trip against pinned `lxml` and `html5lib` parsers (`scripts/check_interop.py`) in the parallel `conformance` CI job.
+
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE). Test fixtures generated from [html5lib-tests](https://github.com/html5lib/html5lib-tests) (MIT), [libxml2](https://gitlab.gnome.org/GNOME/libxml2)'s XPath tests (MIT) and the W3C CSS3 Selectors Test Suite in [web-platform-tests](https://github.com/web-platform-tests/wpt) (BSD-3-Clause).
