@@ -1,6 +1,6 @@
 name = "moonbitstack/moonxml"
 
-version = "0.2.2"
+version = "0.3.0"
 
 readme = "README.md"
 
@@ -42,7 +42,10 @@ keywords = [
   "traversal",
   "edit",
   "scraping",
-  "moonbit",
+  "lxml",
+  "quick-xml",
+  "html5ever",
+  "roxmltree",
 ]
 
 description = "HTML, XML and SVG for MoonBit: parse, query and edit."

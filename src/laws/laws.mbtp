@@ -1,0 +1,3 @@
+predicate valid_dom_depth(depth : Int) {
+  depth >= 0 && depth <= 512
+}
